@@ -10,7 +10,7 @@ export default function Dashboard(){
 
   const fetchData = async () => {
     try {
-        const res = await axios.get("http://localhost:5000/api/dashboard");
+        const res = await axios.get("https://cloud-cost-system.onrender.com/api/dashboard");
         console.log("API DATA:", res.data); 
         setData(res.data);
     } catch (err) {
